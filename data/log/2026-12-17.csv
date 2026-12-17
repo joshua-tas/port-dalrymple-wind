@@ -673,3 +673,6 @@ time_utc,source,id,name,lat,lon,kn,gust_kn,dir_deg
 2026-12-17T04:20:00Z,rems_wind,rw609,Port Admin (Bell Bay),-41.135,146.8696,6,11,284
 2026-12-17T04:20:00Z,rems_wind,rw610,Long Reach,-41.163,146.9192,15,18,259
 2026-12-17T04:20:00Z,rems_wind,rw611,Berth 6 (Bell Bay),-41.1418,146.8547,14,16,286
+2026-12-17T04:30:00Z,rems_wind,rw608,Low Head,-41.0671,146.798,24,30,292
+2026-12-17T04:30:00Z,rems_wind,rw610,Long Reach,-41.163,146.9192,14,17,268
+2026-12-17T04:30:00Z,rems_wind,rw611,Berth 6 (Bell Bay),-41.1418,146.8547,14,16,272
