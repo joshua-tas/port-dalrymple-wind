@@ -692,6 +692,9 @@ time_utc,source,id,name,lat,lon,kn,gust_kn,dir_deg
 2026-12-17T04:50:00Z,rems_wind,rw609,Port Admin (Bell Bay),-41.135,146.8696,13,15,225
 2026-12-17T04:50:00Z,rems_wind,rw610,Long Reach,-41.163,146.9192,17,20,271
 2026-12-17T04:50:00Z,rems_wind,rw611,Berth 6 (Bell Bay),-41.1418,146.8547,17,17,228
+2026-12-17T05:00:00Z,bom,94969,Launceston (Ti Tree Bend),-41.42,147.12,15,21,180
+2026-12-17T05:00:00Z,bom,95964,Low Head (BOM),-41.05,146.79,23,27,270
+2026-12-17T05:00:00Z,bom,95966,Launceston Airport,-41.55,147.22,19,25,225
 2026-12-17T05:00:00Z,openmeteo,om0,Bass Strait off Low Head,-40.94903,146.79488,20.6,28.0,265
 2026-12-17T05:00:00Z,openmeteo,om1,Low Head,-41.08963,146.82858,11.6,29.4,248
 2026-12-17T05:00:00Z,openmeteo,om2,Greens Beach,-41.08963,146.82858,11.6,29.4,248
@@ -699,3 +702,8 @@ time_utc,source,id,name,lat,lon,kn,gust_kn,dir_deg
 2026-12-17T05:00:00Z,openmeteo,om4,Long Reach,-41.23023,146.9914,10.4,24.1,225
 2026-12-17T05:00:00Z,openmeteo,om5,Upper Tamar,-41.370827,147.02586,9.3,21.4,215
 2026-12-17T05:00:00Z,openmeteo,om6,Launceston,-41.441124,147.10791,10.1,24.5,198
+2026-12-17T05:00:00Z,rems_tide,rt616,Low Head tide gauge,-41.0676,146.7979,2.64,2.58,
+2026-12-17T05:00:00Z,rems_wind,rw608,Low Head,-41.0671,146.798,24,29,288
+2026-12-17T05:00:00Z,rems_wind,rw609,Port Admin (Bell Bay),-41.135,146.8696,15,17,220
+2026-12-17T05:00:00Z,rems_wind,rw610,Long Reach,-41.163,146.9192,16,20,307
+2026-12-17T05:00:00Z,rems_wind,rw611,Berth 6 (Bell Bay),-41.1418,146.8547,21,22,233
