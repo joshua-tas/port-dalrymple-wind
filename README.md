@@ -47,3 +47,4 @@ bash scripts/log-data.sh         # fetch + log once (needs curl and jq)
 
 - [Corio Bay wind](https://joshua-tas.github.io/corio-bay-wind/) – Geelong, Victoria
 - [Derwent / Hobart wind](https://joshua-tas.github.io/derwent-wind/) – Tasmania
+- [Port Phillip wind](https://joshua-tas.github.io/port-phillip-wind/) – Port Phillip Bay, Victoria

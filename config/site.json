@@ -1,41 +1,133 @@
 {
-  "slug": "port-dalrymple-wind",
-  "name": "Port Dalrymple wind",
-  "short": "Dalrymple Wind",
-  "place": "Port Dalrymple / Tamar River",
-  "tz": "Australia/Hobart",
-  "center": [-41.12, 146.86],
-  "zoom": 11,
-  "siblings": [
-    {"name": "Corio Bay wind", "url": "https://joshua-tas.github.io/corio-bay-wind/"},
-    {"name": "Derwent / Hobart wind", "url": "https://joshua-tas.github.io/derwent-wind/"}
-  ],
-  "bom": {"product": "IDT60801", "stations": [
-    {"id": "95964", "name": "Low Head (BOM)", "lat": -41.05, "lon": 146.79},
-    {"id": "94969", "name": "Launceston (Ti Tree Bend)", "lat": -41.42, "lon": 147.12},
-    {"id": "95966", "name": "Launceston Airport", "lat": -41.55, "lon": 147.22}
-  ]},
-  "pv": {"stations": []},
-  "rems": {
-    "label": "TasPorts",
-    "api": "https://metoceanapi.tasports.com.au/Rems",
-    "page": "https://metocean.tasports.com.au/bellbay-standby",
-    "wind": {"view": "14", "stations": [
-      {"eq": "608", "name": "Low Head", "lat": -41.0671, "lon": 146.7980},
-      {"eq": "609", "name": "Port Admin (Bell Bay)", "lat": -41.1350, "lon": 146.8696},
-      {"eq": "611", "name": "Berth 6 (Bell Bay)", "lat": -41.1418, "lon": 146.8547},
-      {"eq": "610", "name": "Long Reach", "lat": -41.1630, "lon": 146.9192}
-    ]},
-    "tide": {"view": "36", "eq": "616", "name": "Low Head tide gauge", "lat": -41.0676, "lon": 146.7979}
+ "slug": "port-dalrymple-wind",
+ "name": "Port Dalrymple wind",
+ "short": "Dalrymple Wind",
+ "place": "Port Dalrymple / Tamar River",
+ "tz": "Australia/Hobart",
+ "center": [
+  -41.12,
+  146.86
+ ],
+ "zoom": 11,
+ "siblings": [
+  {
+   "name": "Corio Bay wind",
+   "url": "https://joshua-tas.github.io/corio-bay-wind/"
   },
-  "om": {"grid": [
-    ["Bass Strait off Low Head", -40.95, 146.80],
-    ["Low Head", -41.06, 146.80],
-    ["Greens Beach", -41.10, 146.76],
-    ["Lower Tamar", -41.14, 146.88],
-    ["Long Reach", -41.21, 146.95],
-    ["Upper Tamar", -41.32, 147.03],
-    ["Launceston", -41.43, 147.13]
-  ]},
-  "web": []
+  {
+   "name": "Derwent / Hobart wind",
+   "url": "https://joshua-tas.github.io/derwent-wind/"
+  },
+  {
+   "name": "Port Phillip wind",
+   "url": "https://joshua-tas.github.io/port-phillip-wind/"
+  }
+ ],
+ "bom": {
+  "product": "IDT60801",
+  "stations": [
+   {
+    "id": "95964",
+    "name": "Low Head (BOM)",
+    "lat": -41.05,
+    "lon": 146.79
+   },
+   {
+    "id": "94969",
+    "name": "Launceston (Ti Tree Bend)",
+    "lat": -41.42,
+    "lon": 147.12
+   },
+   {
+    "id": "95966",
+    "name": "Launceston Airport",
+    "lat": -41.55,
+    "lon": 147.22
+   }
+  ]
+ },
+ "pv": {
+  "stations": []
+ },
+ "rems": {
+  "label": "TasPorts",
+  "api": "https://metoceanapi.tasports.com.au/Rems",
+  "page": "https://metocean.tasports.com.au/bellbay-standby",
+  "wind": {
+   "view": "14",
+   "stations": [
+    {
+     "eq": "608",
+     "name": "Low Head",
+     "lat": -41.0671,
+     "lon": 146.798
+    },
+    {
+     "eq": "609",
+     "name": "Port Admin (Bell Bay)",
+     "lat": -41.135,
+     "lon": 146.8696
+    },
+    {
+     "eq": "611",
+     "name": "Berth 6 (Bell Bay)",
+     "lat": -41.1418,
+     "lon": 146.8547
+    },
+    {
+     "eq": "610",
+     "name": "Long Reach",
+     "lat": -41.163,
+     "lon": 146.9192
+    }
+   ]
+  },
+  "tide": {
+   "view": "36",
+   "eq": "616",
+   "name": "Low Head tide gauge",
+   "lat": -41.0676,
+   "lon": 146.7979
+  }
+ },
+ "om": {
+  "grid": [
+   [
+    "Bass Strait off Low Head",
+    -40.95,
+    146.8
+   ],
+   [
+    "Low Head",
+    -41.06,
+    146.8
+   ],
+   [
+    "Greens Beach",
+    -41.1,
+    146.76
+   ],
+   [
+    "Lower Tamar",
+    -41.14,
+    146.88
+   ],
+   [
+    "Long Reach",
+    -41.21,
+    146.95
+   ],
+   [
+    "Upper Tamar",
+    -41.32,
+    147.03
+   ],
+   [
+    "Launceston",
+    -41.43,
+    147.13
+   ]
+  ]
+ },
+ "web": []
 }
