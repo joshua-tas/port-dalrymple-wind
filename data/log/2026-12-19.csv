@@ -232,3 +232,8 @@ time_utc,source,id,name,lat,lon,kn,gust_kn,dir_deg
 2026-12-18T18:10:00Z,rems_wind,rw609,Port Admin (Bell Bay),-41.135,146.8696,1,1,141
 2026-12-18T18:10:00Z,rems_wind,rw610,Long Reach,-41.163,146.9192,2,3,123
 2026-12-18T18:10:00Z,rems_wind,rw611,Berth 6 (Bell Bay),-41.1418,146.8547,1,2,180
+2026-12-18T18:20:00Z,rems_tide,rt616,Low Head tide gauge,-41.0676,146.7979,2.83,2.87,
+2026-12-18T18:20:00Z,rems_wind,rw608,Low Head,-41.0671,146.798,6,8,173
+2026-12-18T18:20:00Z,rems_wind,rw609,Port Admin (Bell Bay),-41.135,146.8696,2,2,144
+2026-12-18T18:20:00Z,rems_wind,rw610,Long Reach,-41.163,146.9192,3,3,146
+2026-12-18T18:20:00Z,rems_wind,rw611,Berth 6 (Bell Bay),-41.1418,146.8547,3,3,202
