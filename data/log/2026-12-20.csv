@@ -84,3 +84,13 @@ time_utc,source,id,name,lat,lon,kn,gust_kn,dir_deg
 2026-12-19T14:50:00Z,rems_wind,rw609,Port Admin (Bell Bay),-41.135,146.8696,2,3,175
 2026-12-19T14:50:00Z,rems_wind,rw610,Long Reach,-41.163,146.9192,4,4,215
 2026-12-19T14:50:00Z,rems_wind,rw611,Berth 6 (Bell Bay),-41.1418,146.8547,3,3,205
+2026-12-19T15:00:00Z,openmeteo,om0,Bass Strait off Low Head,-40.94903,146.79488,11.3,16.9,80
+2026-12-19T15:00:00Z,openmeteo,om1,Low Head,-41.08963,146.82858,5.2,10.5,103
+2026-12-19T15:00:00Z,openmeteo,om2,Greens Beach,-41.08963,146.82858,5.2,10.5,103
+2026-12-19T15:00:00Z,openmeteo,om3,Lower Tamar,-41.15993,146.90987,2.7,5.4,75
+2026-12-19T15:00:00Z,openmeteo,om4,Long Reach,-41.23023,146.9914,2.4,6.2,37
+2026-12-19T15:00:00Z,openmeteo,om5,Upper Tamar,-41.370827,147.02586,2.3,5.1,301
+2026-12-19T15:00:00Z,openmeteo,om6,Launceston,-41.441124,147.10791,2.5,5.4,301
+2026-12-19T15:00:00Z,rems_wind,rw608,Low Head,-41.0671,146.798,2,2,93
+2026-12-19T15:00:00Z,rems_wind,rw609,Port Admin (Bell Bay),-41.135,146.8696,2,3,152
+2026-12-19T15:00:00Z,rems_wind,rw611,Berth 6 (Bell Bay),-41.1418,146.8547,2,2,200
